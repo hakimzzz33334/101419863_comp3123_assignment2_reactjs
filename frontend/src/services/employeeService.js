@@ -1,4 +1,3 @@
-
 import http from './http';
 
 const endpoint = '/emp/employees';
